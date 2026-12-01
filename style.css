@@ -76,3 +76,16 @@
   text-decoration: underline;
   text-underline-offset: 4px;
 }
+
+
+a[target="_blank"]::after {
+  content: "↗";
+  display: inline-block;
+  margin-left: 0.3rem;
+  font-size: 0.85em;
+  transition: transform 0.2s ease;
+}
+
+a[target="_blank"]:hover::after {
+  transform: translate(2px, -2px);
+}
