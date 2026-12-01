@@ -20,7 +20,30 @@
 <h2>Media owner and person responsible for content</h2>
 <p>Cemre Yılmaz<br>Graz, Austria</p>
 <h2>Contact</h2>
-<p>Email: <strong>[ADD YOUR PROFESSIONAL EMAIL ADDRESS]</strong></p>
+<p>Email:
+  <span id="email-container">
+    <button type="button" id="show-email">
+      Show email address
+    </button>
+  </span>
+</p>
+
+<script>
+  document.getElementById("show-email")
+    .addEventListener("click", function () {
+      const user = "YOUR_USERNAME";
+      const domain = "YOUR_DOMAIN.COM";
+      const email = user + "@" + domain;
+
+      const link = document.createElement("a");
+      link.href = "mailto:" + email;
+      link.textContent = email;
+
+      document.getElementById("email-container")
+        .replaceChildren(link);
+    });
+</script>
+</p>
 <h2>Purpose of this website</h2>
 <p>This is a non-commercial personal academic website presenting my research, publications, teaching, academic background, writing and professional projects.</p>
 <h2>Disclosure pursuant to Section 25 of the Austrian Media Act (Mediengesetz)</h2>
