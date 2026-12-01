@@ -1,1 +1,1 @@
-<a href="cemreyilmaz.github.io" target="_blank" rel="noopener noreferrer">cemreyilmaz.github.io</a>
+<a href="cemreyilmaz.github.io">cemreyilmaz.github.io</a>
