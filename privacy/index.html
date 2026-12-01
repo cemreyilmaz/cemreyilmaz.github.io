@@ -19,7 +19,29 @@
     <div class="legal-content">
 <p><strong>Last updated:</strong> 1 December 2026</p>
 <h2>1. Controller and contact</h2>
-<p>Cemre Yılmaz<br>Graz, Austria<br>Email: <strong>[ADD YOUR PROFESSIONAL EMAIL ADDRESS]</strong></p>
+<p>Cemre Yılmaz<br>Graz, Austria<br>Email:
+  <span id="email-container">
+    <button type="button" id="show-email">
+      Show email address
+    </button>
+  </span>
+</p>
+
+<script>
+  document.getElementById("show-email")
+    .addEventListener("click", function () {
+      const user = "cemreyilmaz.work";
+      const domain = "gmail.com";
+      const email = user + "@" + domain;
+
+      const link = document.createElement("a");
+      link.href = "mailto:" + email;
+      link.textContent = email;
+
+      document.getElementById("email-container")
+        .replaceChildren(link);
+    });
+</script></p>
 <h2>2. Website hosting</h2>
 <p>This website is hosted using GitHub Pages, a service provided by GitHub, Inc. When you visit the website, technical connection data, including your IP address, may be processed by GitHub for the purpose of delivering the site and maintaining its security. GitHub states that visitors' IP addresses are logged and stored for security purposes, whether or not a visitor is signed in.</p>
 <p>Where processing is attributable to my operation of the site, the relevant legal basis is Article 6(1)(f) GDPR (legitimate interests in making the website available and maintaining its security). GitHub may also process data under its own applicable terms and privacy policies.</p>
