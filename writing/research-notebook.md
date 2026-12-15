@@ -7,7 +7,7 @@ date: 2026-12-15
 categories:
   - Philosophy
   - Consciousness
-permalink: /why-i-study-seeing.html
+permalink: /research-notebook.html
 extra_css: /assets/css/essay.css
 ---
 **From Molecular Biology to Cognitive Neuroscience**
