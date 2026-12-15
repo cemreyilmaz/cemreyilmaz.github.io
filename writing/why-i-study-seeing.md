@@ -3,6 +3,10 @@ layout: essay
 title: "Why I Study Seeing"
 subtitle: "A personal reflection on physicalism, consciousness, and visual perception"
 description: "A personal reflection on physicalism, consciousness, and visual perception by Cemre Yılmaz."
+date: 2026-12-15
+categories:
+  - Philosophy
+  - Consciousness
 permalink: /why-i-study-seeing.html
 extra_css: /assets/css/essay.css
 ---
