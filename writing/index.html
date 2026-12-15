@@ -1,0 +1,44 @@
+---
+layout: default
+title: Writing
+description: "Essays and reflections on perception, consciousness, philosophy, and the practice of research."
+permalink: /writing/
+---
+<main id="main" class="shell">
+  <header class="intro" style="padding-bottom: 65px;">
+    <p class="eyebrow">Notes, essays &amp; reflections</p>
+    <h1>Writing</h1>
+    <p class="intro-copy">Occasional writings on perception, consciousness, philosophy, and the practice of research.</p>
+  </header>
+
+  {% assign essays = site.pages | where: "layout", "essay" | sort: "date", "first" | reverse %}
+  <section class="section" aria-labelledby="writing-archive-title">
+    <div class="section-label">
+      <h2 id="writing-archive-title">Essays</h2>
+    </div>
+    <div class="section-body">
+      {% for essay in essays %}
+      <article class="publication">
+        <div class="pub-year">
+          {% if essay.date %}
+            <time datetime="{{ essay.date | date: '%Y-%m-%d' }}">{{ essay.date | date: '%b %Y' }}</time>
+          {% else %}
+            Essay
+          {% endif %}
+        </div>
+        <div>
+          <h3><a href="{{ essay.url | relative_url }}" style="font: inherit; text-decoration: none;">{{ essay.title | escape }}</a></h3>
+          {% assign summary = essay.subtitle | default: essay.description %}
+          {% if summary %}<p>{{ summary | escape }}</p>{% endif %}
+          {% if essay.categories and essay.categories != empty %}
+            <p class="muted">{{ essay.categories | join: ' · ' | escape }}</p>
+          {% endif %}
+          <a href="{{ essay.url | relative_url }}" aria-label="Read essay: {{ essay.title | escape }}">Read essay <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+      {% else %}
+      <p class="small-note">New essays will appear here.</p>
+      {% endfor %}
+    </div>
+  </section>
+</main>
