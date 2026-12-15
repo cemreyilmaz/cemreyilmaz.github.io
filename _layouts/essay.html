@@ -1,0 +1,18 @@
+---
+layout: default
+---
+<main id="main" class="shell">
+  <article aria-labelledby="essay-title">
+    <header class="essay-heading">
+      <p class="eyebrow">Writing · Essay</p>
+      <h1 id="essay-title">{{ page.title | escape }}</h1>
+      {% if page.subtitle %}<p class="essay-deck">{{ page.subtitle | escape }}</p>{% endif %}
+    </header>
+    <div class="essay-body">
+      {{ content }}
+    </div>
+  </article>
+  <div class="essay-bottom">
+    <a class="text-link" href="{{ '/' | relative_url }}#writing">Back to Writing <span aria-hidden="true">↗</span></a>
+  </div>
+</main>

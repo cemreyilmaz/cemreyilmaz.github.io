@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5ef">
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <title>{% if page.title %}{% if page.title contains site.title %}{{ page.title | escape }}{% else %}{{ page.title | escape }} — {{ site.title | escape }}{% endif %}{% else %}{{ site.title | escape }}{% endif %}</title>
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <meta property="og:type" content="{% if page.layout == 'essay' %}article{% else %}website{% endif %}">
+  <meta property="og:title" content="{{ page.title | default: site.title | escape }}">
+  <meta property="og:description" content="{{ page.description | default: site.description | escape }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <link rel="stylesheet" href="{{ '/style.css' | relative_url }}">
+  {% if page.extra_css %}<link rel="stylesheet" href="{{ page.extra_css | relative_url }}">{% endif %}
+  {% if page.head_include %}{% include {{ page.head_include }} %}{% endif %}
+</head>
+<body{% if page.body_class %} class="{{ page.body_class | escape }}"{% endif %}>
+  {% include header.html %}
+  {{ content }}
+  {% include footer.html %}
+  {% if page.scripts_include %}{% include {{ page.scripts_include }} %}{% endif %}
+</body>
+</html>
