@@ -2,7 +2,7 @@
 layout: essay
 title: "The Research Notebook: A Place to Think"
 subtitle: "On documenting not only what we discover, but how we come to discover it."
-description: "On documenting not only what we discover, but how we come to discover it by Cemre Yılmaz."
+description: "On documenting not only what we discover, but how we come to discover it"
 date: 2026-12-15
 categories:
   - Philosophy
