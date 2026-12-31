@@ -2,7 +2,7 @@
 layout: essay
 title: "The World I Thought I Knew"
 subtitle: "How a childhood discovery taught me that the world we perceive is not necessarily the world in its entirety"
-description: "How a childhood discovery taught me that the world we perceive is not necessarily the world in its entirety by Cemre Yılmaz."
+description: "How a childhood discovery taught me that the world we perceive is not necessarily the world in its entirety"
 date: 2026-12-29
 categories:
   - Epistemology
