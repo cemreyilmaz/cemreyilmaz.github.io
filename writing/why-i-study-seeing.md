@@ -2,7 +2,7 @@
 layout: essay
 title: "Why I Study Seeing"
 subtitle: "A personal reflection on physicalism, consciousness, and visual perception"
-description: "A personal reflection on physicalism, consciousness, and visual perception by Cemre Yılmaz."
+description: "A personal reflection on physicalism, consciousness, and visual perception"
 date: 2026-12-11
 categories:
   - Philosophy
@@ -35,6 +35,6 @@ What interests me especially is not only what we perceive, but how perceptual ex
 
 I do not expect a single experiment, or even an entire research program, to resolve the philosophical problem of consciousness. But I believe that carefully studying these smaller, experimentally accessible questions can gradually clarify what needs to be explained.
 
-Perhaps this is the simplest way to describe who I am as a researcher: **I approach the mind as part of the physical world, while remaining deeply curious about how that world can be experienced subjectively.**
+Perhaps this is the simplest way to describe who I am as a researcher: I approach the mind as part of the physical world, while remaining deeply curious about how that world can be experienced subjectively.
 
 And visual perception is where I have chosen to investigate that question.
